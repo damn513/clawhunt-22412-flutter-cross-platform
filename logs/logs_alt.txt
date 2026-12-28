@@ -1,0 +1,21 @@
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+Got dependencies!
+2 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/smoke_test.dart: startup
+00:00 +1: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/smoke_test.dart: startup
+00:00 +2: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/smoke_test.dart: startup
+00:00 +3: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/smoke_test.dart: startup
+00:00 +4: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V4
+00:00 +5: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V5
+00:01 +6: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V6
+00:01 +7: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V7
+00:01 +8: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V8
+00:01 +9: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V9
+00:01 +10: D:/agentwork/deliveries/22412/build/audit-run/build/alt4/test/verifier_test.dart: V10
+00:01 +11: All tests passed!
+MODE=alt EXIT=0

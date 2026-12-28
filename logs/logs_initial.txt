@@ -1,0 +1,256 @@
+Resolving dependencies...
+Downloading packages...
++ async 2.13.1
++ boolean_selector 2.1.2
++ characters 1.4.1
++ clock 1.1.3
++ collection 1.19.1
++ fake_async 1.3.3
++ flutter 0.0.0 from sdk flutter
++ flutter_test 0.0.0 from sdk flutter
++ leak_tracker 11.0.2
++ leak_tracker_flutter_testing 3.0.10
++ leak_tracker_testing 3.0.2
++ listen 1.0.1
++ matcher 0.12.20
++ material_color_utilities 0.13.0 (0.13.1 available)
++ meta 1.19.0
++ path 1.9.1
++ sky_engine 0.0.0 from sdk flutter
++ source_span 1.10.2
++ stack_trace 1.12.2
++ stream_channel 2.1.4
++ string_scanner 1.4.1
++ term_glyph 1.2.2
++ test_api 0.7.14 (0.7.16 available)
++ vector_math 2.4.4
++ vm_service 15.4.0
+Changed 25 dependencies!
+2 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/smoke_test.dart: startup
+00:00 +0 -1: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/smoke_test.dart: startup
+00:00 +0 -1: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V1 [E]
+  Expected: <3>
+    Actual: <null>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\verifier_test.dart 20:60                       main.<fn>
+  
+00:00 +0 -2: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/smoke_test.dart: startup
+00:00 +0 -2: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V2 [E]
+  Expected: <3>
+    Actual: <0>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\verifier_test.dart 24:28                       main.<fn>
+  
+00:00 +0 -3: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/smoke_test.dart: startup
+00:00 +0 -3: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V3 [E]
+  Expected: throws <Instance of 'Exception'>
+    Actual: <Instance of 'Future<OrderLoadResult>'>
+     Which: emitted <Instance of 'OrderLoadResult'>
+  
+  package:matcher                                    expectLater
+  package:flutter_test/src/widget_tester.dart 507:8  expectLater
+  test\verifier_test.dart 27:5                       main.<fn>
+  
+00:00 +1 -3: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V4
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-list'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      one (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:11:21)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:29:26)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart line 11
+The test description was:
+  V4
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -4: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V4 [E]
+  Test failed. See exception logs above.
+  The test description was: V4
+  
+00:00 +1 -4: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V5
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-detail-pane'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      one (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:11:21)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:32:30)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart line 11
+The test description was:
+  V5
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -5: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V5 [E]
+  Test failed. See exception logs above.
+  The test description was: V5
+  
+00:00 +1 -5: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V6
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'order-filter-paid'>]: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:37:34)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  V6
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -6: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V6 [E]
+  Test failed. See exception logs above.
+  The test description was: V6
+  
+00:00 +1 -6: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V7
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-offline-badge'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      one (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:11:21)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:43:21)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart line 11
+The test description was:
+  V7
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -7: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V7 [E]
+  Test failed. See exception logs above.
+  The test description was: V7
+  
+00:00 +1 -7: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V8
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-error'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      one (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:11:21)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:47:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart line 11
+The test description was:
+  V8
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -8: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V8 [E]
+  Test failed. See exception logs above.
+  The test description was: V8
+  
+00:00 +1 -8: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V9
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-empty'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      one (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:11:21)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:51:40)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart line 11
+The test description was:
+  V9
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -9: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V9 [E]
+  Test failed. See exception logs above.
+  The test description was: V9
+  
+00:00 +1 -9: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V10
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'order-item-A1'>]: []" (used in a call to "tap()") could not
+find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart:54:34)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  V10
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -10: D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V10 [E]
+  Test failed. See exception logs above.
+  The test description was: V10
+  
+00:00 +1 -10: Some tests failed.
+
+Failing tests:
+  D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V1
+  D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V10
+  D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V2
+  D:/agentwork/deliveries/22412/build/audit-run/build/initial/test/verifier_test.dart: V3
+  ... and 6 more
+MODE=initial EXIT=1
