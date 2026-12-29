@@ -28,7 +28,7 @@ v3 实现 commit：d2050437c9504009b116b8dcb0919cdea7d4f572（保留既有历史
 每条命令的完整捕获输出在同名 `logs/<mode>.txt`；环境原始版本在 logs/environment.txt。日志为本机 PowerShell 实际进程输出。
 
 预检与质检
-v2 对同一正文的两次平台预检曾分别返回 `would_pass=false`、score 6、`blocked_by=["reproducibility"]`，以及 `would_pass=true`、score 7、`blocked_by=[]`。critic 对重复运行非确定；响应没有 relevance、feasibility、acceptance、evidence 分项字段，故不宣称四项分别通过。v3 最新预检完整响应记录于 `precheck_response.json`。预检为 dry-run；本包未调用正式 solution 提交接口。
+v3 同一正文（SHA-256 `0ee5c429af928f2495b49d39e21033da4434e0002017ca7c3cfb25aaf7a8b411`）的 precheck 多次运行结果不一致：1 次 `would_pass=true`、score 7；4 次 `would_pass=false`、score 5/4，`blocked_by` 含 correctness/reproducibility，critic 指出题面自述“人类工程师复核待完成”，未满足标准 3。全部响应与时间记录在 `precheck_response.json`；v2 历史两次结果见 `v2/precheck_response.json`。critic 对重复运行非确定；precheck 响应没有 relevance、feasibility、acceptance、evidence 分项字段，故不宣称四项分别通过。预检为 dry-run；本包未调用正式 solution 提交接口。
 
 来源、授权与复核状态
 内容是订单专用原创虚构业务练习，不冒称脱敏真实项目或真实工程师履历；无生产数据、凭证、个人隐私或未授权第三方内容。Flutter SDK 与 flutter_test 采用 BSD-3-Clause。原创交付内容授权平台及评测方复制、改写、加工、衍生使用，并用于 AI 模型训练和评测。独立复核身份如实为 Codex（AI agent，非人类工程师）；人类工程师复核待完成，docs/HUMAN_REVIEW_TEMPLATE.md 仅为空白模板。

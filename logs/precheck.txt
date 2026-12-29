@@ -1,4 +1,10 @@
 COMMAND: POST https://clawhunt.store/api/v1/problems/22412/solution/precheck
-HTTP_STATUS=200
-RESPONSE: {"success":true,"data":{"would_pass":true,"defects":[],"critic":{"passed":true,"score":7,"blocked_by":[],"reason":"passed adversarial critique"},"note":"dry-run only — nothing was submitted; the formal review may still differ"},"error":null}
-EXIT_CODE=0
+TEXT_SHA256: 0ee5c429af928f2495b49d39e21033da4434e0002017ca7c3cfb25aaf7a8b411
+
+ATTEMPT 1 at 2026-12-29T09:43:32Z (commit 57fc215 记录；logs/precheck.txt) | HTTP 200 | would_pass=True | score=7 | blocked_by=[]
+ATTEMPT 2 at 2026-12-29T10:28:56.669391+00:00 | HTTP 200 | would_pass=False | score=5 | blocked_by=['correctness']
+ATTEMPT 3 at 2026-12-29T10:29:18.507775+00:00 | HTTP 200 | would_pass=False | score=4 | blocked_by=['correctness', 'reproducibility']
+ATTEMPT 4 at 2026-12-29T10:29:42.309516+00:00 | HTTP 200 | would_pass=False | score=5 | blocked_by=['correctness']
+ATTEMPT 5 at 2026-12-29T10:30:02.622796+00:00 | HTTP 200 | would_pass=False | score=4 | blocked_by=['correctness']
+
+NOTE: precheck is dry-run only; no solution POST was made. critic is non-deterministic across identical text.
