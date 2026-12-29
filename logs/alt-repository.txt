@@ -1,0 +1,13 @@
+00:00 +0: loading D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/smoke_test.dart: startup
+00:00 +1: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/smoke_test.dart: startup
+00:00 +2: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/smoke_test.dart: startup
+00:00 +3: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/smoke_test.dart: startup
+00:00 +4: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V4 narrow layout has list and no detail pane
+00:00 +5: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V5 wide layout selects detail by key
+00:01 +6: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item
+00:01 +7: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V7 cache fallback shows offline badge
+00:01 +8: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V8 retry reloads after transient error
+00:01 +9: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V9 empty result has empty state
+00:01 +10: D:/agentwork/deliveries/22412/v2/build/run_alt-repository_20261229122442331/test/verifier_test.dart: V10 narrow item opens declared detail text
+00:01 +11: All tests passed!

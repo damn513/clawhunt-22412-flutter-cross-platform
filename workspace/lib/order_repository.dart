@@ -14,6 +14,5 @@ class OrderRepository {
   const OrderRepository({required this.api,required this.cache});
   final OrderApi api;
   final OrderCache cache;
-  Future<OrderLoadResult> load({bool forceRefresh=false})=>
-      Future.value(const OrderLoadResult([]));
+  Future<OrderLoadResult> load({bool forceRefresh=false})=>throw UnimplementedError();
 }

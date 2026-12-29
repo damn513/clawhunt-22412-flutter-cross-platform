@@ -16,13 +16,13 @@ class OrderRepository {
   final OrderCache cache;
   Future<OrderLoadResult> load({bool forceRefresh=false}) async {
     try {
-      final fresh=await api.fetchOrders();
-      await cache.write(fresh);
-      return OrderLoadResult(fresh);
+      final x=await api.fetchOrders();
+      await cache.write(x);
+      return OrderLoadResult(x);
     } catch (_) {
-      final old=await cache.read();
-      if(old==null)rethrow;
-      return OrderLoadResult(old,fromCache:true,offline:true);
+      final x=await cache.read();
+      if(x==null)rethrow;
+      return OrderLoadResult(x,fromCache:true,offline:true);
     }
   }
 }

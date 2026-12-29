@@ -1,0 +1,49 @@
+00:00 +0: loading D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/smoke_test.dart: startup
+00:00 +1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/smoke_test.dart: startup
+00:00 +1 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/smoke_test.dart: startup
+00:00 +1 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V2 failed API returns cached orders and flags offline [E]
+  Exception: api offline
+  lib\order_api.dart 9:19          MockOrderApi.fetchOrders
+  lib\order_repository.dart 18:27  OrderRepository.load
+  test\verifier_test.dart 36:21    main.<fn>
+  
+00:00 +2 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/smoke_test.dart: startup
+00:00 +3 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V4 narrow layout has list and no detail pane
+00:00 +4 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V5 wide layout selects detail by key
+00:00 +5 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item
+00:01 +6 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V7 cache fallback shows offline badge
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'order-offline-badge'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart:18:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart:57:21)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart line 18
+The test description was:
+  V7 cache fallback shows offline badge
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +6 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V7 cache fallback shows offline badge [E]
+  Test failed. See exception logs above.
+  The test description was: V7 cache fallback shows offline badge
+  
+00:01 +6 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V8 retry reloads after transient error
+00:01 +7 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V9 empty result has empty state
+00:01 +8 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V10 narrow item opens declared detail text
+00:01 +9 -2: Some tests failed.
+
+Failing tests:
+  D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V2 failed API returns cached orders and flags offline
+  D:/agentwork/deliveries/22412/v2/build/run_neg-nocache_20261229122416951/test/verifier_test.dart: V7 cache fallback shows offline badge

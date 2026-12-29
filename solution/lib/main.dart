@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'order_repository.dart';
 export 'order_repository.dart';
@@ -67,6 +68,4 @@ class _State extends State<OrderApp> {
 
 String status(OrderStatus s)=>['待处理','已支付','已取消'][s.index];
 Widget detail(Order o)=>Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
-  Text('订单号：${o.id}'),Text('客户：${o.customer}'),
-  Text('金额：¥${(o.amountCents/100).toStringAsFixed(2)}'),Text('状态：${status(o.status)}'),
-]);
+  Text('订单号：${o.id}'),Text('客户：${o.customer}'),Text('金额：¥${(o.amountCents/100).toStringAsFixed(2)}'),Text('状态：${status(o.status)}')]);
