@@ -1,0 +1,5 @@
+COMMAND: . D:\agentwork\env.ps1; flutter test test/smoke_test.dart --reporter expanded
+00:00 +0: loading D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart
+00:00 +0: startup
+00:00 +1: All tests passed!
+EXIT_CODE=0

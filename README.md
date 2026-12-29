@@ -28,7 +28,7 @@ regressions are covered.
 |---|---|---|
 | ref | 11 passed, exit 0 | `logs/ref.txt` |
 | ref repeat 1/2 | 11 passed each, exit 0 | `logs/ref-repeat-1.txt`, `logs/ref-repeat-2.txt` |
-| initial | smoke passed; 10 verifier failures, exit 1 | `logs/initial.txt` |
+| initial | isolated smoke passed; full run smoke passed plus 10 verifier failures, exit 1 | `logs/initial-smoke.txt`, `logs/initial.txt` |
 | neg-nocache | V2, V7 failed, exit 1 | `logs/neg-nocache.txt` |
 | neg-noresponsive | V5, V6 failed, exit 1 | `logs/neg-noresponsive.txt` |
 | neg-cache-corrupt | V1, V2 failed, exit 1 | `logs/neg-cache-corrupt.txt` |
