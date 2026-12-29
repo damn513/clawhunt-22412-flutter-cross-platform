@@ -6,6 +6,7 @@ ClawHunt #22412 v3 | Flutter 跨端适配
 仓库与目录
 匿名仓库：https://github.com/damn513/clawhunt-22412-flutter-cross-platform
 v3 实现 commit：d2050437c9504009b116b8dcb0919cdea7d4f572（保留既有历史，普通新提交）。
+材料对齐 commit：a6329321db7be037f82395b26d84cc1012ad4687（逐文件 SOURCES、预检多次结果记录）。
 目录：task.md、workspace/、solution/、verifier/、alt/repository_variant/、alt/ui_variant/、negative/、logs/、run.ps1、SOURCES.md、README.md、docs/HUMAN_REVIEW_TEMPLATE.md。
 从仓库根运行：`.\run.ps1 -Mode ref`。脚本隔离构建并注入 verifier。
 
