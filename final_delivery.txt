@@ -1,0 +1,35 @@
+ClawHunt #22412 v2 | Flutter 移动端跨端适配
+
+对应客户目标
+客户目标：“真实开发场景全栈任务/用户轨迹（跨端适配）”；“一单交一题”。本交付是一道完整 Flutter 订单看板任务，含初始工程、参考解、公开契约 verifier、两种正确替代实现、两个负例和可复现证据。
+
+仓库与文件
+公开仓库：https://github.com/damn513/clawhunt-22412-flutter-cross-platform
+v2 实现 commit：0d4785925897100220c8286f09453810f7ae59d6（基于历史 4d74d9858e71b3b394fc235dafd2fc9370fc06e6，非改写）。
+目录：task.md；workspace/；solution/；verifier/；alt/repository_variant/、alt/ui_variant/；negative/nocache/、negative/noresponsive/；logs/；run.ps1；SOURCES.md；README.md。
+从仓库根目录：`.\run.ps1 -Mode ref`。各模式先复制独立 workspace，再以 `flutter pub get --offline` 解析并执行 verifier 或 analyze。
+
+依赖与访问
+记录环境：Flutter 3.50.4 stable，Dart 3.14.4，Windows x64（logs/environment.txt）。SDK 约束 `>=3.0.0 <4.0.0`。仅 Flutter SDK 和 flutter_test，无外部 package；不需账号、密钥、付费服务或测试时网络。使用 `flutter pub get --offline`，依赖需预装/缓存。
+
+验收对照（平台 5 条）
+1 完整题目：task.md 写明背景、功能、模块签名、Key/文案和验收；workspace、solution、verifier、SOURCES.md 齐全。实现：仓库对应目录。验证：`.\run.ps1 -Mode ref`。实际：`00:01 +11: All tests passed!`、`MODE=ref EXIT=0`（logs/ref.txt）。
+2 可复现：含 3 条虚构样例订单和离线运行脚本。验证：连续两次 `.\run.ps1 -Mode ref`。实际均 `00:01 +11: All tests passed!`、`MODE=ref EXIT=0`（logs/ref-repeat-1.txt、ref-repeat-2.txt）。
+3 verifier 质量：V1-V10 覆盖缓存写入/回退/错误、窄宽布局、详情、resize 筛选、离线标记、重试、空态；交互和响应式适用，微型本地数据任务不适用性能基准。验证：ref + `.\run.ps1 -Mode analyze`。实际 ref 11 全绿，analyze `No issues found. (ran in 5.0s)`、退出码 0。verifier/README.md 记录契约复核方法及限制：没有单独人工复核人。
+4 实现判别：`.\run.ps1 -Mode initial` 初始仅 smoke 通过，10 项 verifier 失败；`neg-nocache` 失败 V2、V7；`neg-noresponsive` 失败 V5、V6；`alt-repository` 与 `alt-ui` 各 11 全绿。退出码依次 1、1、1、0、0。详见 logs/initial.txt、neg-nocache.txt、neg-noresponsive.txt、alt-repository.txt、alt-ui.txt。
+5 来源授权：SOURCES.md 说明这是资深工程师为题构建的虚构脱敏示例，不伪称真实项目；逐文件来源、BSD-3-Clause Flutter SDK、AI 训练/评测及改写授权均已列明；无生产数据、凭证、个人隐私。
+
+原始验证记录
+命令：`. D:\agentwork\env.ps1; .\run.ps1 -Mode ref`；真实输出末行为 `00:01 +11: All tests passed!` / `MODE=ref EXIT=0`。
+命令：`. D:\agentwork\env.ps1; .\run.ps1 -Mode initial`；真实输出末行为 `00:01 +1 -10: Some tests failed.` / `MODE=initial EXIT=1`；smoke startup 是首个通过测试。
+命令：`.\run.ps1 -Mode neg-nocache`；失败测试 V2、V7，`MODE=neg-nocache EXIT=1`。
+命令：`.\run.ps1 -Mode neg-noresponsive`；失败测试 V5、V6，`MODE=neg-noresponsive EXIT=1`。
+命令：`.\run.ps1 -Mode alt-repository`、`.\run.ps1 -Mode alt-ui`；各 `00:01 +11: All tests passed!`、退出码 0。
+命令：`.\run.ps1 -Mode analyze`；`No issues found. (ran in 5.0s)`、`MODE=analyze EXIT=0`。
+逐次完整 stdout/stderr 在仓库 logs/，环境原始版本在 logs/environment.txt。
+
+来源与授权
+内容为本题原创的虚构订单业务；素材及数据均自建。SOURCES.md 列出文件来源与许可证。平台及评测方获准复制、改写、加工、用于 AI 模型训练和评测。
+
+预检与状态
+平台预检真实响应：HTTP 200，`would_pass=true`，`defects=[]`，critic score 7，`blocked_by=[]`；响应原文见 `precheck_response.json`。此前两次 GitHub push 遇到连接重置/443 不可达；本机仓库有 v2 实现 commit，但远端推送仍待网络恢复。没有调用正式 solution 提交接口；未获用户“提交”指令前不正式提交。
