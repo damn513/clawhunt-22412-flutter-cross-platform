@@ -32,4 +32,4 @@ v2 实现 commit：0d4785925897100220c8286f09453810f7ae59d6（基于历史 4d74d
 内容为本题原创的虚构订单业务；素材及数据均自建。SOURCES.md 列出文件来源与许可证。平台及评测方获准复制、改写、加工、用于 AI 模型训练和评测。
 
 预检与状态
-平台预检真实响应：HTTP 200，`would_pass=true`，`defects=[]`，critic score 7，`blocked_by=[]`；响应原文见 `precheck_response.json`。此前两次 GitHub push 遇到连接重置/443 不可达；本机仓库有 v2 实现 commit，但远端推送仍待网络恢复。没有调用正式 solution 提交接口；未获用户“提交”指令前不正式提交。
+平台预检真实响应：HTTP 200，`would_pass=true`，`defects=[]`，critic score 7，`blocked_by=[]`；响应原文见 `precheck_response.json`。仓库已推送到 GitHub 并验证匿名 raw 可访问。没有调用正式 solution 提交接口；未获用户“提交”指令前不正式提交。
