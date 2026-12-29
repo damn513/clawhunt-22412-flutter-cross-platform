@@ -14,7 +14,7 @@ source code or third-party datasets are included.
 | `alt/**` | Original alternate implementations authored for this exercise | Exercise grant below |
 | `negative/**` | Original intentionally faulty variants authored for this exercise | Exercise grant below |
 | `task.md`, `README.md`, `run.ps1`, `final_delivery.txt`, `docs/**` | Original task, run and delivery documentation/templates | Exercise grant below |
-| `logs/**` | Unmodified local command output captured on the stated Windows machine; not third-party material | Evidence output; underlying code grant applies |
+| `logs/**`, `precheck_response.json` | Local process output or platform dry-run response captured for this package; no credential is included | Evidence output; underlying code grant applies |
 
 All non-SDK source and data are original for this exercise. The only external
 software dependency is the installed Flutter SDK, including `flutter_test`,

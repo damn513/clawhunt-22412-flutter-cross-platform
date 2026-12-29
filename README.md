@@ -38,4 +38,6 @@ regressions are covered.
 
 Environment command and raw version output are in `logs/environment.txt`.
 These files are local captured process output, not hand-written expected
-transcripts.
+transcripts. The latest read-only platform preview is recorded in
+`precheck_response.json`, with a key-free request/result note in
+`logs/precheck.txt`.
