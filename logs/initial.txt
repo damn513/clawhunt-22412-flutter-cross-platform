@@ -1,24 +1,25 @@
-00:00 +0: loading D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/smoke_test.dart
-00:00 +0: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/smoke_test.dart: startup
-00:00 +0 -1: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/smoke_test.dart: startup
-00:00 +0 -1: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V1 successful load writes cache [E]
+COMMAND: .\run.ps1 -Mode initial
+00:00 +0: loading D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart: startup
+00:00 +0 -1: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart: startup
+00:00 +0 -1: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V1 successful load writes the exact API orders to cache [E]
   UnimplementedError
   lib\order_repository.dart 17:60  OrderRepository.load
-  test\verifier_test.dart 31:54    main.<fn>
+  test\verifier_test.dart 67:40    main.<fn>
   
-00:00 +0 -2: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/smoke_test.dart: startup
-00:00 +0 -2: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V2 failed API returns cached orders and flags offline [E]
+00:00 +0 -2: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart: startup
+00:00 +0 -2: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V2 failed API returns the exact cached orders and flags offline [E]
   UnimplementedError
   lib\order_repository.dart 17:60  OrderRepository.load
-  test\verifier_test.dart 35:59    main.<fn>
+  test\verifier_test.dart 74:22    main.<fn>
   
-00:00 +0 -3: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/smoke_test.dart: startup
-00:00 +0 -3: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V3 no cache propagates API error [E]
+00:00 +0 -3: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/smoke_test.dart: startup
+00:00 +0 -3: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V3 no cache propagates API error [E]
   UnimplementedError
   lib\order_repository.dart 17:60  OrderRepository.load
-  test\verifier_test.dart 40:55    main.<fn>
+  test\verifier_test.dart 82:55    main.<fn>
   
-00:00 +1 -3: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V4 narrow layout has list and no detail pane
+00:00 +1 -3: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V4 narrow layout has list and no detail pane
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -26,8 +27,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:42:26)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:85:5)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -37,15 +38,15 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart line 23
 The test description was:
   V4 narrow layout has list and no detail pane
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +1 -4: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V4 narrow layout has list and no detail pane [E]
+00:00 +1 -4: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V4 narrow layout has list and no detail pane [E]
   Test failed. See exception logs above.
   The test description was: V4 narrow layout has list and no detail pane
   
-00:00 +1 -4: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V5 wide layout selects detail by key
+00:00 +1 -4: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V5 wide layout shows every selected order detail field
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -53,8 +54,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:45:30)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:91:5)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -64,25 +65,25 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart line 23
 The test description was:
-  V5 wide layout selects detail by key
+  V5 wide layout shows every selected order detail field
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +1 -5: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V5 wide layout selects detail by key [E]
+00:00 +1 -5: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V5 wide layout shows every selected order detail field [E]
   Test failed. See exception logs above.
-  The test description was: V5 wide layout selects detail by key
+  The test description was: V5 wide layout shows every selected order detail field
   
-00:00 +1 -5: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item
+00:00 +1 -5: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V6 every status filter keeps its exact set across resize
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following assertion was thrown running a test:
-The finder "Found 0 widgets with key [<'order-filter-paid'>]: []" (used in a call to "tap()") could
+The finder "Found 0 widgets with key [<'order-filter-all'>]: []" (used in a call to "tap()") could
 not find any matching widgets.
 
 When the exception was thrown, this was the stack:
 #0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
 #1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
 #2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
-#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:50:34)
+#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:105:15)
 <asynchronous suspension>
 #4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -92,20 +93,20 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 The test description was:
-  V6 filter survives resize and hides nonmatching item
+  V6 every status filter keeps its exact set across resize
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +1 -6: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item [E]
+00:00 +1 -6: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V6 every status filter keeps its exact set across resize [E]
   Test failed. See exception logs above.
-  The test description was: V6 filter survives resize and hides nonmatching item
+  The test description was: V6 every status filter keeps its exact set across resize
   
-00:00 +1 -6: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V7 cache fallback shows offline badge
+00:00 +1 -6: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V7 cache fallback shows the declared offline message
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following UnimplementedError was thrown running a test:
 UnimplementedError
 
 When the exception was thrown, this was the stack:
-#0      OrderRepository.load (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/lib/order_repository.dart:17:60)
-#1      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:56:58)
+#0      OrderRepository.load (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/lib/order_repository.dart:17:60)
+#1      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:120:22)
 #2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
 <asynchronous suspension>
 #3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
@@ -114,13 +115,13 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 The test description was:
-  V7 cache fallback shows offline badge
+  V7 cache fallback shows the declared offline message
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +1 -7: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V7 cache fallback shows offline badge [E]
+00:00 +1 -7: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V7 cache fallback shows the declared offline message [E]
   Test failed. See exception logs above.
-  The test description was: V7 cache fallback shows offline badge
+  The test description was: V7 cache fallback shows the declared offline message
   
-00:00 +1 -7: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V8 retry reloads after transient error
+00:00 +1 -7: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V8 retry reloads after transient error
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -128,8 +129,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:60:78)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:129:5)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -139,15 +140,15 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart line 23
 The test description was:
   V8 retry reloads after transient error
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +1 -8: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V8 retry reloads after transient error [E]
+00:00 +1 -8: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V8 retry reloads after transient error [E]
   Test failed. See exception logs above.
   The test description was: V8 retry reloads after transient error
   
-00:00 +1 -8: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V9 empty result has empty state
+00:00 +1 -8: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V9 empty result shows the declared empty message
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -155,8 +156,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:64:55)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:138:5)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -166,15 +167,15 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart line 23
 The test description was:
-  V9 empty result has empty state
+  V9 empty result shows the declared empty message
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:01 +1 -9: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V9 empty result has empty state [E]
+00:00 +1 -9: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V9 empty result shows the declared empty message [E]
   Test failed. See exception logs above.
-  The test description was: V9 empty result has empty state
+  The test description was: V9 empty result shows the declared empty message
   
-00:01 +1 -9: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V10 narrow item opens declared detail text
+00:00 +1 -9: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V10 narrow item opens all declared detail fields
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following assertion was thrown running a test:
 The finder "Found 0 widgets with key [<'order-item-A1'>]: []" (used in a call to "tap()") could not
@@ -184,7 +185,7 @@ When the exception was thrown, this was the stack:
 #0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
 #1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
 #2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
-#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart:67:34)
+#3      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart:143:13)
 <asynchronous suspension>
 #4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -194,17 +195,18 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 The test description was:
-  V10 narrow item opens declared detail text
+  V10 narrow item opens all declared detail fields
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:01 +1 -10: D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V10 narrow item opens declared detail text [E]
+00:00 +1 -10: D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V10 narrow item opens all declared detail fields [E]
   Test failed. See exception logs above.
-  The test description was: V10 narrow item opens declared detail text
+  The test description was: V10 narrow item opens all declared detail fields
   
-00:01 +1 -10: Some tests failed.
+00:00 +1 -10: Some tests failed.
 
 Failing tests:
-  D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V1 successful load writes cache
-  D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V10 narrow item opens declared detail text
-  D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V2 failed API returns cached orders and flags offline
-  D:/agentwork/deliveries/22412/v2/build/run_initial_20261229122406957/test/verifier_test.dart: V3 no cache propagates API error
+  D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V1 successful load writes the exact API orders to cache
+  D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V10 narrow item opens all declared detail fields
+  D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V2 failed API returns the exact cached orders and flags offline
+  D:/agentwork/deliveries/22412/v3/build/run_initial_20261229173601451/test/verifier_test.dart: V3 no cache propagates API error
   ... and 6 more
+EXIT_CODE=1

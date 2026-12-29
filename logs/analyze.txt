@@ -1,2 +1,4 @@
-Analyzing run_analyze_20261229122506371...                      
-No issues found! (ran in 5.0s)
+COMMAND: .\run.ps1 -Mode analyze
+Analyzing run_analyze_20261229173717938...                      
+No issues found! (ran in 4.7s)
+EXIT_CODE=0

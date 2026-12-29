@@ -1,10 +1,11 @@
-00:00 +0: loading D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/smoke_test.dart
-00:00 +0: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/smoke_test.dart: startup
-00:00 +1: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/smoke_test.dart: startup
-00:00 +2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/smoke_test.dart: startup
-00:00 +3: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/smoke_test.dart: startup
-00:00 +4: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V4 narrow layout has list and no detail pane
-00:00 +5: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V5 wide layout selects detail by key
+COMMAND: .\run.ps1 -Mode neg-noresponsive
+00:00 +0: loading D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/smoke_test.dart: startup
+00:00 +1: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/smoke_test.dart: startup
+00:00 +2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/smoke_test.dart: startup
+00:00 +3: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/smoke_test.dart: startup
+00:00 +4: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V4 narrow layout has list and no detail pane
+00:00 +5: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V5 wide layout shows every selected order detail field
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -12,8 +13,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart:45:30)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart:91:5)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -23,15 +24,15 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart line 23
 The test description was:
-  V5 wide layout selects detail by key
+  V5 wide layout shows every selected order detail field
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +5 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V5 wide layout selects detail by key [E]
+00:00 +5 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V5 wide layout shows every selected order detail field [E]
   Test failed. See exception logs above.
-  The test description was: V5 wide layout selects detail by key
+  The test description was: V5 wide layout shows every selected order detail field
   
-00:00 +5 -1: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item
+00:00 +5 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V6 every status filter keeps its exact set across resize
 ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
 The following TestFailure was thrown running a test:
 Expected: exactly one matching candidate
@@ -39,8 +40,8 @@ Expected: exactly one matching candidate
    Which: means none were found but one was expected
 
 When the exception was thrown, this was the stack:
-#4      yes (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart:18:23)
-#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart:53:5)
+#4      yes (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart:23:23)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart:110:7)
 <asynchronous suspension>
 #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
 <asynchronous suspension>
@@ -50,20 +51,21 @@ When the exception was thrown, this was the stack:
 (elided one frame from package:stack_trace)
 
 This was caught by the test expectation on the following line:
-  file:///D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart line 18
+  file:///D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart line 23
 The test description was:
-  V6 filter survives resize and hides nonmatching item
+  V6 every status filter keeps its exact set across resize
 ════════════════════════════════════════════════════════════════════════════════════════════════════
-00:01 +5 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item [E]
+00:01 +5 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V6 every status filter keeps its exact set across resize [E]
   Test failed. See exception logs above.
-  The test description was: V6 filter survives resize and hides nonmatching item
+  The test description was: V6 every status filter keeps its exact set across resize
   
-00:01 +5 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V7 cache fallback shows offline badge
-00:01 +6 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V8 retry reloads after transient error
-00:01 +7 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V9 empty result has empty state
-00:01 +8 -2: D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V10 narrow item opens declared detail text
+00:01 +5 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V7 cache fallback shows the declared offline message
+00:01 +6 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V8 retry reloads after transient error
+00:01 +7 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V9 empty result shows the declared empty message
+00:01 +8 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V10 narrow item opens all declared detail fields
 00:01 +9 -2: Some tests failed.
 
 Failing tests:
-  D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V5 wide layout selects detail by key
-  D:/agentwork/deliveries/22412/v2/build/run_neg-noresponsive_20261229122429590/test/verifier_test.dart: V6 filter survives resize and hides nonmatching item
+  D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V5 wide layout shows every selected order detail field
+  D:/agentwork/deliveries/22412/v3/build/run_neg-noresponsive_20261229173622957/test/verifier_test.dart: V6 every status filter keeps its exact set across resize
+EXIT_CODE=1

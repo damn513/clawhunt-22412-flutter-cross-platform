@@ -9,16 +9,19 @@
 ## 公开契约
 分别从 `lib/models.dart`、`lib/order_api.dart`、`lib/order_cache.dart`、`lib/order_repository.dart` 导入 `OrderStatus`、`Order`、`OrderApi`、`OrderCache`、`OrderRepository`、`OrderLoadResult`、`MockOrderApi`、`InMemoryOrderCache`。`Order` 字段为 `id:String`、`customer:String`、`amountCents:int`、`status:OrderStatus`。`OrderApi.fetchOrders()` 返回 `Future<List<Order>>`；`OrderCache.write(List<Order>)` 返回 `Future<void>`，`read()` 返回 `Future<List<Order>?>`。`OrderRepository` 构造函数接收 `api` 与 `cache`，`load({bool forceRefresh=false})` 返回 `Future<OrderLoadResult>`；结果公开 `orders`、`fromCache`、`offline`。`lib/main.dart` 必须导出 `OrderApp`，并提供 `main()`.
 
-## UI 约定
+## UI 与文案约定
 必须使用这些 Widget Key：`order-list`、`order-detail-pane`、`order-offline-badge`、`order-retry`、`order-error`、`order-empty`、`order-filter-all`、`order-filter-pending`、`order-filter-paid`、`order-filter-cancelled`、`order-item-<id>`。详情文案必须包含 `订单号：<id>`、`客户：<customer>`、`金额：¥<amount>`、`状态：<中文状态>`；筛选标签文案为 `全部`、`待处理`、`已支付`、`已取消`，离线文案为 `离线：显示缓存数据`，错误文案为 `加载失败`，空态文案为 `暂无订单`，重试按钮为 `重试`.
 
 ## 验收标准
-1. 平台完整性：题面、初始 workspace、参考解、verifier、来源授权说明齐全。
-2. 可复现：Flutter 3.50.4 / Dart 3.14.4 下 `flutter pub get --offline && flutter test` 可运行，测试可离线复现，无账号、密钥或网络。
-3. 验证质量：verifier 覆盖成功加载、缓存回退、错误、筛选、详情、重试、空态、宽窄布局和回归；独立复核记录在 `verifier/README.md`.
-4. 实现判别：不得删测、写死测试结果或破坏已有接口；参考解和不同结构的正确实现全通过，至少两个负例失败。
-5. 来源合规：所有代码为资深工程师为本题构建的脱敏业务示例，来源、逐文件清单、许可证和 AI 训练/评测及改写授权在 `SOURCES.md`.
-6. 功能逐项：成功写缓存(V1)、缓存回退(V2)、无缓存报错(V3)、窄屏列表(V4)、宽屏详情(V5)、筛选跨 resize(V6)、离线标志(V7)、重试(V8)、空态(V9)、窄屏详情(V10).
+平台标准：
+1. 交付完整 Flutter 移动端跨端适配题，包含题面、初始 workspace、参考解、verifier、来源与授权说明。
+2. 工程可独立启动并稳定复现；记录 SDK、依赖、访问条件和实际运行结果。
+3. verifier 应覆盖功能与回归、正确性及适用的交互/性能检查，并有独立复核记录。当前人工工程师复核待完成，不能以自动测试或 AI 复核替代。
+4. 不完整实现和规避测试的实现应失败；符合公开契约的不同实现应通过。
+5. 来源可追溯，授权覆盖 AI 模型训练、评测与改写加工；不含生产数据、凭证、隐私或无权交付内容。
+
+功能检查编号：
+V1 成功加载后缓存与 API 返回订单逐字段一致（id、customer、amountCents、status）；V2 API 失败后返回缓存的同一组字段并标记 fromCache/offline；V3 无缓存时传播 API 错误；V4 窄屏显示列表且不显示详情 pane；V5 宽屏选中订单后详情的订单号、客户、金额、状态均与数据对象一致；V6 all/pending/paid/cancelled 的可见订单集合正确，且在宽窄屏 resize 后保持；V7 缓存回退时显示约定离线文案；V8 暂时失败后重试并显示订单；V9 空结果显示约定空态文案；V10 窄屏点选后详情四字段均与数据对象一致。
 
 ## 约束与运行
-保留模块关系和已有行为；不得删除测试、绕过 verifier、把订单数据写死在 repository 或改变公开 Key。工作区运行 `flutter pub get; flutter test`。完整验证由根目录 `run.ps1` 执行。SDK 约束为 `>=3.0.0 <4.0.0`，只依赖 Flutter SDK 自带 `flutter`/`flutter_test`，可离线运行。
+保留模块关系和已有行为；不得删除测试、绕过 verifier、把订单数据写死在 repository 或改变公开 Key。工作区运行 `flutter pub get --offline; flutter test`。完整验证由根目录 `run.ps1` 执行。SDK 约束为 `>=3.0.0 <4.0.0`，只依赖 Flutter SDK 自带 `flutter`/`flutter_test`，可离线运行。

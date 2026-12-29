@@ -1,0 +1,71 @@
+COMMAND: .\run.ps1 -Mode neg-detail-corrupt
+00:00 +0: loading D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/smoke_test.dart
+00:00 +0: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/smoke_test.dart: startup
+00:00 +1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/smoke_test.dart: startup
+00:00 +2: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/smoke_test.dart: startup
+00:00 +3: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/smoke_test.dart: startup
+00:00 +4: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V4 narrow layout has list and no detail pane
+00:00 +5: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V5 wide layout shows every selected order detail field
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "金额：¥45.90": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      expectDetails (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart:60:3)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart:94:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart line 60
+The test description was:
+  V5 wide layout shows every selected order detail field
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +5 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V5 wide layout shows every selected order detail field [E]
+  Test failed. See exception logs above.
+  The test description was: V5 wide layout shows every selected order detail field
+  
+00:01 +5 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V6 every status filter keeps its exact set across resize
+00:01 +6 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V7 cache fallback shows the declared offline message
+00:01 +7 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V8 retry reloads after transient error
+00:01 +8 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V9 empty result shows the declared empty message
+00:01 +9 -1: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V10 narrow item opens all declared detail fields
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "金额：¥128.00": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      expectDetails (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart:60:3)
+#5      main.<anonymous closure> (file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart:145:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart line 60
+The test description was:
+  V10 narrow item opens all declared detail fields
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +9 -2: D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V10 narrow item opens all declared detail fields [E]
+  Test failed. See exception logs above.
+  The test description was: V10 narrow item opens all declared detail fields
+  
+00:01 +9 -2: Some tests failed.
+
+Failing tests:
+  D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V10 narrow item opens all declared detail fields
+  D:/agentwork/deliveries/22412/v3/build/run_neg-detail-corrupt_20261229173644475/test/verifier_test.dart: V5 wide layout shows every selected order detail field
+EXIT_CODE=1

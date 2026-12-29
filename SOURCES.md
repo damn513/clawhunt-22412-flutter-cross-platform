@@ -1,19 +1,27 @@
 # Sources and authorization
 
-This package was constructed by a senior engineer specifically for ClawHunt
-#22412. It is a fictional, anonymized order domain and is not presented as a
-copy of a real production project. All order names, amounts and IDs are
-synthetic. No production data, credentials, personal information or restricted
-third party content is included.
+This is an original synthetic order-board exercise assembled for order #22412.
+It is not claimed to be a sanitized real production project and no unverifiable
+human author credential is asserted. IDs, customer names and amounts are
+invented. No production data, personal information, credentials, third-party
+source code or third-party datasets are included.
 
-File sources: `workspace/` is the intentionally incomplete starter; `solution/`
-is the reference implementation; `verifier/` is an independently designed
-public-contract test; `alt/` contains two independently structured correct
-implementations; `negative/` contains deliberate failures; `run.ps1`, README
-and task documents are delivery metadata. Code is original for this task.
+| Paths | Origin / authoring method | License |
+|---|---|---|
+| `workspace/**` | Original synthetic starter files authored/assembled for this exercise; includes three invented seed orders | Exercise grant below |
+| `solution/**` | Original reference implementation authored for this exercise | Exercise grant below |
+| `verifier/**` | Original public-contract tests and documentation authored for this exercise | Exercise grant below |
+| `alt/**` | Original alternate implementations authored for this exercise | Exercise grant below |
+| `negative/**` | Original intentionally faulty variants authored for this exercise | Exercise grant below |
+| `task.md`, `README.md`, `run.ps1`, `final_delivery.txt`, `docs/**` | Original task, run and delivery documentation/templates | Exercise grant below |
+| `logs/**` | Unmodified local command output captured on the stated Windows machine; not third-party material | Evidence output; underlying code grant applies |
 
-The Flutter SDK and `flutter_test` are used under their published
-BSD-3-Clause license. There are no additional packages. The author grants the
-platform and its evaluators permission to copy, modify, translate, process,
-train AI models on, and evaluate this material, including derived and edited
-versions. The grant covers all files in this delivery.
+All non-SDK source and data are original for this exercise. The only external
+software dependency is the installed Flutter SDK, including `flutter_test`,
+under the Flutter project's BSD-3-Clause license. No additional package
+dependencies are declared. SDK installation itself is not redistributed here.
+
+The authoring grant permits the platform, buyer and evaluators to copy, modify,
+adapt, translate, process, create derivative versions from, use for AI model
+training, and evaluate all original exercise materials and synthetic data.
+This grant covers all exercise-authored files listed above.
